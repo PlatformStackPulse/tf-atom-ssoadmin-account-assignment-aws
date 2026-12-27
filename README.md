@@ -23,7 +23,7 @@ Terraform atom that assigns an AWS IAM Identity Center (SSO) permission set to a
 
 ```hcl
 module "sso_account_assignment" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-ssoadmin-account-assignment-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-ssoadmin-account-assignment-aws.git?ref=v1.1.0"
 
   # tf-label identity
   namespace = "eg"
